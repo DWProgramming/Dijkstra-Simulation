@@ -27,4 +27,4 @@ Assets/
 ├── Materials/        # LineRenderer 및 UI용 머티리얼
 └── Prefabs/          # 노드 및 UI 프리팹
 ```
-<img width="1276" height="746" alt="image" src="https://github.com/user-attachments/assets/732e7e6c-01cc-47dd-ab38-e79833b51440" />
+<img width="1279" height="800" alt="image" src="https://github.com/user-attachments/assets/22c71fb5-460c-4ba6-9c31-98e18c657888" />
